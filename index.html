@@ -9,10 +9,12 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
   <!-- Font Awesome icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- AOS (Animate On Scroll) CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css">
 </head>
 
 
-<body style="background: rgb(237,241,245); color: rgb(18,38,58);">
+<body style="background: rgb(237,241,245); color: rgb(18,38,58); overflow-x: hidden;">
 
   <nav class="navbar navbar-expand-lg fixed-top bg-white border-bottom">
     <div class="container">
@@ -39,26 +41,28 @@
   <header id="home" class="container" style="padding-top: 130px;">
     <div class="row align-items-center g-5">
       <div class="col-lg-7">
-        <p class="fs-5 mb-2" style="color: rgb(91,107,123);">Hi, I'm</p>
-        <h1 class="display-3 fw-bold">Muhammad Yaseen N</h1>
-        <p class="fs-4 mt-3">Computer Science engineer who builds web apps and security tools in Python.</p>
-        <p class="mb-4" style="color: rgb(91,107,123);">B.Tech graduate (2026) from Thiruvananthapuram, looking for a full-time role with real problems to solve.</p>
-        <a href="#projects" class="btn btn-dark rounded-pill px-4 me-2">See my projects</a>
-        <a href="Yaseen_Resume.pdf" class="btn btn-outline-dark rounded-pill px-4" download>
-          <i class="fa-solid fa-download me-2"></i>Download resume
-        </a>
+        <p class="fs-5 mb-2" style="color: rgb(91,107,123);" data-aos="fade-up">Hi, I'm</p>
+        <h1 class="display-3 fw-bold" data-aos="fade-up" data-aos-delay="100">Muhammad Yaseen N</h1>
+        <p class="fs-4 mt-3" data-aos="fade-up" data-aos-delay="200">Computer Science engineer who builds web apps and security tools in Python.</p>
+        <p class="mb-4" style="color: rgb(91,107,123);" data-aos="fade-up" data-aos-delay="300">B.Tech graduate (2026) from Thiruvananthapuram, looking for a full-time role with real problems to solve.</p>
+        <div data-aos="fade-up" data-aos-delay="400">
+          <a href="#projects" class="btn btn-dark rounded-pill px-4 me-2">See my projects</a>
+          <a href="Yaseen_Resume.pdf" class="btn btn-outline-dark rounded-pill px-4" download>
+            <i class="fa-solid fa-download me-2"></i>Download resume
+          </a>
+        </div>
       </div>
       <div class="col-lg-5 text-center">
-        <img src="./assets/profile.png" alt="Portrait of Muhammad Yaseen N" class="img-fluid" style="max-width: 340px;">
+        <img src="./assets/profile.png" alt="Portrait of Muhammad Yaseen N" class="img-fluid" style="max-width: 340px;" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="1000">
       </div>
     </div>
   </header>
 
 
   <section id="about" class="container" style="padding-top: 50px;scroll-margin-top: 100px;">
-    <h2 class="fw-bold mb-4">About me</h2>
+    <h2 class="fw-bold mb-4" data-aos="fade-up">About me</h2>
     <div class="row g-4">
-      <div class="col-lg-8">
+      <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
         <p class="fs-5">I'm organized and dependable, and I like keeping several things moving at once without dropping any of them. I stay positive under pressure and take on extra responsibility when the team needs it.</p>
         <p>My work so far covers cybersecurity hardware, face recognition, and full stack web development. I'm now looking for a full-time role where I can apply my time management, communication, and problem-solving skills.</p>
       </div>
@@ -68,12 +72,12 @@
 
 
   <section id="projects" class="container" style="padding-top: 50px;scroll-margin-top: 100px;">
-    <h2 class="fw-bold mb-4">Projects</h2>
+    <h2 class="fw-bold mb-4" data-aos="fade-up">Projects</h2>
     <div class="row g-4">
 
 
 
-      <div class="col-12">
+      <div class="col-12" data-aos="fade-up">
         <div class="card p-4 border-start border">
           <h3 class="h4"><i class="fa-solid fa-shield-halved me-2" style="color: rgb(15,118,110);"></i>SafeLink: Smart Multi-Port and Wireless Threat Detection and Protection System</h3>
           <p>A portable cybersecurity device built on a Raspberry Pi 4 and Python. It monitors, detects, and blocks threats across USB-A, USB-C, HDMI, AUX, Bluetooth, and Wi-Fi.</p>
@@ -93,7 +97,7 @@
 
 
 
-      <div class="col-md-6">
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
         <div class="card p-4 h-100">
           <h3 class="h5"><i class="fa-solid fa-user-check me-2" style="color: rgb(15,118,110);"></i>Face Detection Attendance System</h3>
           <p>Automates attendance by recognising faces and recording them in real time. Data is stored in MongoDB, with a responsive web interface and Excel reports.</p>
@@ -108,7 +112,7 @@
       </div>
 
 
-      <div class="col-md-6">
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
         <div class="card p-4 h-100">
           <h3 class="h5"><i class="fa-solid fa-hotel me-2" style="color: rgb(15,118,110);"></i>Hotel Management System</h3>
           <p>A desktop app for handling hotel bookings, built in NetBeans. It taught me user interface design, database connections, and booking workflows.</p>
@@ -127,9 +131,9 @@
 
 
   <section id="skills" class="container" style="padding-top: 50px;scroll-margin-top: 100px;">
-    <h2 class="fw-bold mb-4">Skills</h2>
+    <h2 class="fw-bold mb-4" data-aos="fade-up">Skills</h2>
     <div class="row g-4">
-      <div class="col-md-4">
+      <div class="col-md-4" data-aos="fade-up">
         <div class="card p-4 h-100">
           <h3 class="h5"><i class="fa-solid fa-code me-2" style="color: rgb(15,118,110);"></i>Technical</h3>
           <div>
@@ -150,7 +154,7 @@
           </div>
         </div>
       </div>
-      <div class="col-md-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
         <div class="card p-4 h-100">
           <h3 class="h5"><i class="fa-solid fa-handshake me-2" style="color: rgb(15,118,110);"></i>Soft skills</h3>
           <div>
@@ -163,7 +167,7 @@
           </div>
         </div>
       </div>
-      <div class="col-md-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
         <div class="card p-4 h-100">
           <h3 class="h5"><i class="fa-solid fa-language me-2" style="color: rgb(15,118,110);"></i>Languages</h3>
           <p class="mb-1"><strong>English</strong>: Full professional proficiency</p>
@@ -178,19 +182,19 @@
 
 
   <section id="education" class="container" style="padding-top: 50px;scroll-margin-top: 100px;">
-    <h2 class="fw-bold mb-4">Education</h2>
+    <h2 class="fw-bold mb-4" data-aos="fade-up">Education</h2>
     <ul class="ps-4">
-      <li class="mb-4">
+      <li class="mb-4" data-aos="fade-up">
         <p class="mb-0" style="color: rgb(91,107,123);">2022 to 2026</p>
         <h3 class="h5">Bachelor of Technology, Computer Science and Engineering</h3>
         <p class="mb-0">APJ Abdul Kalam Technological University<br>Rajadhani Institute of Engineering and Technology, Attingal</p>
       </li>
-      <li class="mb-4">
+      <li class="mb-4" data-aos="fade-up" data-aos-delay="100">
         <p class="mb-0" style="color: rgb(91,107,123);">2020 to 2022</p>
         <h3 class="h5">Higher Secondary School Certificate</h3>
         <p class="mb-0">Central Board of Secondary Education<br>VSSC Central School, Thumba</p>
       </li>
-      <li>
+      <li data-aos="fade-up" data-aos-delay="200">
         <p class="mb-0" style="color: rgb(91,107,123);">2019 to 2020</p>
         <h3 class="h5">Secondary School Certificate</h3>
         <p class="mb-0">Central Board of Secondary Education<br>VSSC Central School, Thumba</p>
@@ -201,16 +205,16 @@
 
 
   <section id="certificates" class="container" style="padding-top: 50px;scroll-margin-top: 100px;">
-    <h2 class="fw-bold mb-4">Certificates and experience</h2>
+    <h2 class="fw-bold mb-4" data-aos="fade-up">Certificates and experience</h2>
     <div class="row g-4">
-      <div class="col-md-6">
+      <div class="col-md-6" data-aos="fade-up">
         <div class="card p-4 h-100">
           <h3 class="h5"><i class="fa-solid fa-certificate me-2" style="color: rgb(15,118,110);"></i>Certificates</h3>
           <p class="mb-2"><strong>Full Stack Web Development</strong><br><span style="color: rgb(91,107,123);">Gtec Computer Education, 2026</span></p>
           <p class="mb-0"><strong>Mastering Cyber Defence</strong><br><span style="color: rgb(91,107,123);">RedTeam Hacker Academy, 2024</span></p>
         </div>
       </div>
-      <div class="col-md-6">
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
         <div class="card p-4 h-100">
           <h3 class="h5"><i class="fa-solid fa-people-group me-2" style="color: rgb(15,118,110);"></i>Leadership and visits</h3>
           <p class="mb-2"><strong>Vice-Chairperson, FOSSCELL RIET</strong><br><span style="color: rgb(91,107,123);">Under ICFOSS (International Centre for Free and Open Source Solutions), Kazhakuttom, Thiruvananthapuram</span></p>
@@ -223,9 +227,9 @@
 
 
   <section id="contact" class="container" style="padding-top: 50px; padding-bottom: 50px; scroll-margin-top: 100px;">
-    <h2 class="fw-bold mb-4">Get in touch</h2>
+    <h2 class="fw-bold mb-4" data-aos="fade-up">Get in touch</h2>
     <div class="row g-5">
-      <div class="col-lg-5">
+      <div class="col-lg-5" data-aos="fade-up">
         <p>I'm open to full-time roles. Send a message and I'll reply as soon as I can.</p>
         <p class="d-block bg-white border rounded p-3 mb-2 text-dark">
           <a href="mailto:yaseennavaskzm@gmail.com" style="text-decoration: none; color: black;"><i class="fa-solid fa-envelope me-2" style="color: rgb(15,118,110);"></i>yaseennavaskzm@gmail.com</a>
@@ -237,7 +241,7 @@
           <a href="https://www.linkedin.com/in/muhammad-yaseen-9b350b2b3" style="text-decoration: none; color: black;"><i class="fa-brands fa-linkedin me-2" style="color: rgb(15,118,110);"></i>LinkedIn profile</a>
         </p>
       </div>
-      <div class="col-lg-7">
+      <div class="col-lg-7" data-aos="fade-up" data-aos-delay="150">
 
 
         <form class="card p-4" action="" method="post" enctype="text/plain">
@@ -264,8 +268,16 @@
     </div>
   </footer>
 
-  <!-- Bootstrap JS (needed for the mobile menu toggle) -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- AOS JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,   
+      once: false,     
+      offset: 80       
+    });
+  </script>
 
 </body>
 </html>
